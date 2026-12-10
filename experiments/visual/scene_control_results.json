@@ -1,0 +1,28 @@
+{
+  "frame_roc_auc": 1.0,
+  "frame_balanced_accuracy": 1.0,
+  "sequence_roc_auc": 1.0,
+  "sequence_accuracy": 1.0,
+  "fold_roc_auc": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "permutation_frame_roc_auc": [
+    0.3692,
+    0.6733,
+    0.5626,
+    0.4768,
+    0.537
+  ],
+  "settings": {
+    "stride": 1,
+    "n_splits": 5,
+    "random_state": 42,
+    "frames": 7452,
+    "fall_recording_frames": 1192,
+    "adl_recording_frames": 6260
+  }
+}

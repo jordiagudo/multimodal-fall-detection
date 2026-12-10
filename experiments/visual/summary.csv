@@ -1,0 +1,5 @@
+,accuracy,accuracy,precision,precision,recall,recall,f1,f1,pr_auc,pr_auc
+,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,
+logistic_regression,0.9552,0.036,0.8215,0.1884,0.9347,0.018,0.8633,0.1173,0.9692,0.0226
+random_forest,0.9818,0.0118,0.9663,0.0146,0.9239,0.0357,0.9441,0.0136,0.9884,0.0056

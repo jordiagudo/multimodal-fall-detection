@@ -1,0 +1,97 @@
+{
+  "test_sequences": [
+    "adl-01",
+    "adl-05",
+    "adl-06",
+    "adl-09",
+    "adl-18",
+    "adl-22",
+    "adl-25",
+    "adl-27",
+    "fall-08",
+    "fall-14",
+    "fall-16",
+    "fall-21",
+    "fall-22",
+    "fall-26"
+  ],
+  "test_frames": 1756,
+  "threshold": 0.5,
+  "fusion_weights": {
+    "A": 0.5,
+    "B": 0.5
+  },
+  "frame_metrics": {
+    "A": {
+      "accuracy": 0.9504555808656037,
+      "precision": 0.9758454106280193,
+      "recall": 0.7112676056338029,
+      "f1": 0.8228105906313645,
+      "pr_auc": 0.918805212819355,
+      "true_positives": 202,
+      "false_positives": 5,
+      "true_negatives": 1467,
+      "false_negatives": 82,
+      "fall_sequences_detected": 6,
+      "fall_sequences_total": 6,
+      "transition_sequences_detected": 6,
+      "adl_sequences_with_false_alarm": 1,
+      "adl_sequences_total": 8,
+      "mean_detection_latency_ms": 344.6666666666667,
+      "median_detection_latency_ms": 250.5
+    },
+    "B": {
+      "accuracy": 0.9840546697038725,
+      "precision": 0.9571428571428572,
+      "recall": 0.9436619718309859,
+      "f1": 0.950354609929078,
+      "pr_auc": 0.9934778102547275,
+      "true_positives": 268,
+      "false_positives": 12,
+      "true_negatives": 1460,
+      "false_negatives": 16,
+      "fall_sequences_detected": 6,
+      "fall_sequences_total": 6,
+      "transition_sequences_detected": 6,
+      "adl_sequences_with_false_alarm": 0,
+      "adl_sequences_total": 8,
+      "mean_detection_latency_ms": 83.33333333333333,
+      "median_detection_latency_ms": 66.5
+    },
+    "C": {
+      "accuracy": 0.9789293849658315,
+      "precision": 1.0,
+      "recall": 0.8697183098591549,
+      "f1": 0.9303201506591338,
+      "pr_auc": 0.9937664614370852,
+      "true_positives": 247,
+      "false_positives": 0,
+      "true_negatives": 1472,
+      "false_negatives": 37,
+      "fall_sequences_detected": 6,
+      "fall_sequences_total": 6,
+      "transition_sequences_detected": 6,
+      "adl_sequences_with_false_alarm": 0,
+      "adl_sequences_total": 8,
+      "mean_detection_latency_ms": 183.66666666666666,
+      "median_detection_latency_ms": 200.5
+    }
+  },
+  "runtime": {
+    "A": {
+      "total_seconds": 0.05898277499363758,
+      "milliseconds_per_frame": 0.033589279609133015,
+      "frames_per_second": 29771.403603669347
+    },
+    "B": {
+      "total_seconds": 21.408034376989235,
+      "milliseconds_per_frame": 12.191363540426673,
+      "frames_per_second": 82.02527934500444
+    },
+    "C": {
+      "total_seconds": 20.423773935006466,
+      "milliseconds_per_frame": 11.630850760254251,
+      "frames_per_second": 85.97823328773758
+    }
+  }
+}

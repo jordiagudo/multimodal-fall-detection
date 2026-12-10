@@ -1,0 +1,15 @@
+sequence_name,class,frames,positive_frames,false_alarm,false_alarm_frames,fall_detected,transition_detected,latency_ms,detection_phase,pre_fall_false_positive_frames,transition_frames_detected
+adl-01,adl,144,0,False,0.0,,,,,,
+adl-05,adl,180,0,False,0.0,,,,,,
+adl-06,adl,216,0,False,0.0,,,,,,
+adl-09,adl,150,0,False,0.0,,,,,,
+adl-18,adl,237,0,False,0.0,,,,,,
+adl-22,adl,240,0,False,0.0,,,,,,
+adl-25,adl,110,0,False,0.0,,,,,,
+adl-27,adl,100,0,False,0.0,,,,,,
+fall-08,fall,91,71,,,True,True,0.0,transition,9.0,30.0
+fall-14,fall,61,49,,,True,True,0.0,transition,3.0,30.0
+fall-16,fall,55,32,,,True,True,234.0,transition,0.0,23.0
+fall-21,fall,55,30,,,True,True,133.0,transition,0.0,25.0
+fall-22,fall,56,49,,,True,True,133.0,transition,0.0,26.0
+fall-26,fall,61,49,,,True,True,0.0,transition,0.0,30.0

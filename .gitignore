@@ -1,0 +1,19 @@
+# Original UR Fall dataset (downloaded and extracted data)
+/data/raw/ur_fall/
+
+# Python virtual environments
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Generated temporal window datasets
+/data/processed/windows/
+/data/processed/binary_windows/
+
+
+/data/processed/visual_embeddings_resnet18.npz
+
+# Trained deployment artifacts
+/artifacts/models/
